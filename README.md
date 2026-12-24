@@ -6,7 +6,7 @@
 <a href="https://www.youtube.com/@tohimanshu"><img src="assets/btn-youtube.png" height="34" alt="YouTube"></a>
 <a href="https://twitter.com/fromanshu"><img src="assets/btn-x.png" height="34" alt="X"></a>
 <a href="https://www.instagram.com/fromanshugupta/"><img src="assets/btn-instagram.png" height="34" alt="Instagram"></a>
-<a href="https://calendly.com/fixinsecurity/30min"><img src="assets/btn-book.png" height="34" alt="Book a Call"></a>
+<a href="https://calendly.com/fixinsecurity/30-minute-consult"><img src="assets/btn-book.png" height="34" alt="Book a Call"></a>
 </p>
 
 I build and lead security programs, and I share free, open source tools and templates for security teams.
@@ -36,4 +36,4 @@ For more than 20 years I have built security at high-growth companies including 
 - **Watch:** [technical security talks](https://youtube.com/playlist?list=PL_rBhEdko_OS08W1xbcfELa_Rm_SCJmZW) and [interviews](https://youtube.com/playlist?list=PL_rBhEdko_ORUcYN40FpuLLkZrXlM-6RA)
 - **Co-author:** [The AI Security Guide](https://secureaiguide.com/) and [The Purple Book of Software Security](https://www.thepurplebook.club/the-book)
 
-**Want to talk about security, speaking or advisory work?** [Book 30 minutes with me](https://calendly.com/fixinsecurity/30min).
+**Want to talk about security, speaking or advisory work?** [Book a paid 30-minute consultation](https://calendly.com/fixinsecurity/30-minute-consult).
