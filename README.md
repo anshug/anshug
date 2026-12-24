@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/header.png" width="100%" alt="Anshu Gupta, Founder and CISO, Fixin Security. AI security, post-quantum cryptography and critical infrastructure."></p>
 
 <p align="center">
-<a href="https://www.anshugupta.com/"><img src="assets/btn-website.png" height="38" alt="Website"></a>
-<a href="https://www.linkedin.com/in/fromanshu/"><img src="assets/btn-linkedin.png" height="38" alt="LinkedIn"></a>
-<a href="https://www.youtube.com/@tohimanshu"><img src="assets/btn-youtube.png" height="38" alt="YouTube"></a>
-<a href="https://twitter.com/fromanshu"><img src="assets/btn-x.png" height="38" alt="X"></a>
-<a href="https://www.instagram.com/fromanshugupta/"><img src="assets/btn-instagram.png" height="38" alt="Instagram"></a>
-<a href="https://calendly.com/fixinsecurity/30min"><img src="assets/btn-book.png" height="38" alt="Book a Call"></a>
+<a href="https://www.anshugupta.com/"><img src="assets/btn-website.png" height="34" alt="Website"></a>
+<a href="https://www.linkedin.com/in/fromanshu/"><img src="assets/btn-linkedin.png" height="34" alt="LinkedIn"></a>
+<a href="https://www.youtube.com/@tohimanshu"><img src="assets/btn-youtube.png" height="34" alt="YouTube"></a>
+<a href="https://twitter.com/fromanshu"><img src="assets/btn-x.png" height="34" alt="X"></a>
+<a href="https://www.instagram.com/fromanshugupta/"><img src="assets/btn-instagram.png" height="34" alt="Instagram"></a>
+<a href="https://calendly.com/fixinsecurity/30min"><img src="assets/btn-book.png" height="34" alt="Book a Call"></a>
 </p>
 
 I build and lead security programs, and I share free, open source tools and templates for security teams.
