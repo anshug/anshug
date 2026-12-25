@@ -16,6 +16,7 @@ For more than 20 years I have built security at high-growth companies including 
 ## Open Source Projects
 
 <p align="center">
+<a href="https://github.com/anshug/artex-defense-hub"><img src="assets/card-artex-defense-hub.png" width="49%" alt="ARTEX Defense Hub: detect and stop ARTEX and other AI-driven attacks"></a>
 <a href="https://github.com/anshug/pqc-migration-kit"><img src="assets/card-pqc-migration-kit.png" width="49%" alt="PQC Migration Kit: free templates to plan and run a post-quantum migration"></a>
 <a href="https://github.com/anshug/claude-mythos"><img src="assets/card-claude-mythos.png" width="49%" alt="Claude Mythos: prompts that turn LLMs into a coordinated red team"></a>
 <a href="https://github.com/anshug/agent-safety-prompts"><img src="assets/card-agent-safety-prompts.png" width="49%" alt="Agent Safety Prompts: drop-in prompts and policies for safe AI agents"></a>
